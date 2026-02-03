@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+}
+
+
+.top-bar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 20px 40px;
+    color: white;
+}
+
+.top-bar h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 28px;
+}
+
+#logoutBtn {
+    justify-self: end;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#logoutBtn:hover {
+    background: #cc0000;
+    transform: scale(1.05);
+}
+
+
+.app-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#nueva-tarea {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+#agregar-tarea {
+    background-color: rgb(142, 16, 142);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#agregar-tarea:hover {
+    background-color: rgb(110,10,110);
+    transform: scale(1.08);
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f5f5f5;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    transition: 0.2s;
+}
+
+li:hover {
+    background: #eaeaea;
+    transform: scale(1.02);
+}
+
+li span {
+    flex: 1;
+}
+
+
+li button {
+    margin-left: 5px;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-size: 12px;
+}
+
+.btn-eliminar { background: #ff4d4d; }
+.btn-eliminar:hover { background: #cc0000; }
+
+.btn-completar { background: #28a745; }
+.btn-completar:hover { background: #1e7e34; }
+
+.btn-editar { background: #007bff; }
+.btn-editar:hover { background: #0056b3; }
